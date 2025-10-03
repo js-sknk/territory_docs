@@ -97,9 +97,9 @@
 ## 📞 고객 지원
 
 ### 지원 방법
-- **이메일**: support@aura-territory.com
-- **응답 시간**: 평일 24시간 이내
-- **지원 언어**: 한국어
+- **이메일**: jw.js@kakao.com
+- **jw.js@kakao.com
+- **지원jw.js@kakao.com
 
 ### 문의 시 포함할 정보
 1. **기기 정보**: iPhone/iPad 모델, iOS 버전
@@ -178,9 +178,7 @@
 ## 📞 연락처
 
 **Aura Development Team**
-- **지원 이메일**: support@aura-territory.com
-- **개발팀**: dev@aura-territory.com
-- **개인정보 문의**: privacy@aura-territory.com
+- **지원 이메일**: jw.js@kakao.com
 
 ---
 

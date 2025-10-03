@@ -126,7 +126,6 @@
 ---
 
 **문의사항**
-- 이메일: support@aura-territory.com
-- 개발팀: dev@aura-territory.com
+- 이메일: jw.js@kakao.com
 
 *본 약관에 대한 문의나 개선 의견이 있으시면 언제든지 연락해 주시기 바랍니다.*
